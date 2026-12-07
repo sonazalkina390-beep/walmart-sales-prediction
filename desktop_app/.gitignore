@@ -1,0 +1,60 @@
+#  Python / PySide6 / ML
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Виртуальные окружения
+env/
+venv/
+ENV/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# IDE (PyCharm, VS Code)
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+#Проектные файлы 
+
+# Файл с токеном бота
+.env
+
+# Скомпилированные модели (могут быть большими и привязаны к версии библиотек)
+desktop_app/models/*.joblib
+*.joblib
+
+# Локальная база данных истории (содержит личные данные/тесты)
+history.db
+
+# Логи и временные изображения от бота
+bot_log.txt
+olap_heatmap.png
+metrics_chart.png
+*.tmp
+*.log
